@@ -1,0 +1,27 @@
+# Build artifacts
+build/
+*.o
+
+# Executables
+0x41sh
+my_env
+my_exec
+my_pipe
+
+# Editor files
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+
+# Debug files
+*.gdb
+core
